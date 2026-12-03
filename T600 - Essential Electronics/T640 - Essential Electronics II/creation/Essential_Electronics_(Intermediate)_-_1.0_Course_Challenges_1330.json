@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Challenge #01:  Capacitors - Circuits with capacitors",
+    "module": "Class 1: Capacitors",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25608"
+  },
+  {
+    "name": "Challenge #02: Introduction to Variable Resistance - LED Brightness control",
+    "module": "Class 2:  Introduction to Variable Resistance",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25609"
+  },
+  {
+    "name": "Challenge #03: Introduction to Variable Resistance - RGB LED with switches",
+    "module": "Class 2:  Introduction to Variable Resistance",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25610"
+  },
+  {
+    "name": "Challenge #04: Introduction to Variable Resistance - RGB LED with variable resistor",
+    "module": "Class 2:  Introduction to Variable Resistance",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25611"
+  },
+  {
+    "name": "Challenge #05: Introduction to Variable Resistance - Luminescent Indicator",
+    "module": "Class 2:  Introduction to Variable Resistance",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25612"
+  },
+  {
+    "name": "Challenge #06:  Semiconductors - Testing the diode",
+    "module": "Class 3: Semiconductors",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25613"
+  },
+  {
+    "name": "Challenge #07: Semiconductors - Transistor as a switch",
+    "module": "Class 3: Semiconductors",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25614"
+  },
+  {
+    "name": "Challenge #08: Semiconductors - Transistor as an amplifier",
+    "module": "Class 3: Semiconductors",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25615"
+  },
+  {
+    "name": "Challenge #09: Semiconductors - Testing voltage regulator",
+    "module": "Class 3: Semiconductors",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25616"
+  },
+  {
+    "name": "Challenge #10: Motors - Testing the motor",
+    "module": "Class 4: Motors",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25617"
+  },
+  {
+    "name": "Challenge #11: Motors - Control the speed",
+    "module": "Class 4: Motors",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25618"
+  },
+  {
+    "name": "Challenge #12: DPDT Robot - Assemble the robot",
+    "module": "Class 5: DPDT Robot",
+    "url": "https://lms.zebrarobotics.com/courses/1330/assignments/25619"
+  }
+]

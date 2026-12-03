@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Challenge #01: Introduction to Electricity - Static Electricity",
+    "module": "Class 1: Introduction to Electricity",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25336"
+  },
+  {
+    "name": "Challenge #02: Introduction to Electricity - Dynamic Electricity",
+    "module": "Class 1: Introduction to Electricity",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25337"
+  },
+  {
+    "name": "Challenge #03: Introduction to Electricity - How is electricity generated?",
+    "module": "Class 1: Introduction to Electricity",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25338"
+  },
+  {
+    "name": "Challenge #04: Introduction to Current and Voltage - Experiments with current",
+    "module": "Class 2: Introduction to Current and Voltage",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25340"
+  },
+  {
+    "name": "Challenge #05: Introduction to Current and Voltage - Measuring Voltage using a Multimeter",
+    "module": "Class 2: Introduction to Current and Voltage",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25341"
+  },
+  {
+    "name": "Challenge #06: Introduction to Circuits - Open and Closed Circuits",
+    "module": "Class 3: Introduction to Circuits",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25342"
+  },
+  {
+    "name": "Challenge #07: Introduction to Circuits - Multimeter",
+    "module": "Class 3: Introduction to Circuits",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25343"
+  },
+  {
+    "name": "Challenge #08: Introduction to Circuits - Circuit by using Switch",
+    "module": "Class 3: Introduction to Circuits",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25344"
+  },
+  {
+    "name": "Challenge #09: Resistors - Effects of the Resistor",
+    "module": "Class 4: Resistors",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25345"
+  },
+  {
+    "name": "Challenge #10: Resistors - Read the resistance & Measuring Resistor Value by using Multimeter",
+    "module": "Class 4: Resistors",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25348"
+  },
+  {
+    "name": "Challenge #11: Ohm's Law - Designing and reading a circuit",
+    "module": "Class: 5 Ohm's Law",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25349"
+  },
+  {
+    "name": "Challenge #12: Ohm's Law -  Understanding Ohm's Law",
+    "module": "Class: 5 Ohm's Law",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25350"
+  },
+  {
+    "name": "Challenge #13: Series and Parallel connection - Design a Series Circuit",
+    "module": "Class 6: Series and Parallel connection",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25352"
+  },
+  {
+    "name": "Challenge #14: Series and Parallel connection - Design a Parallel Circuit",
+    "module": "Class 6: Series and Parallel connection",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25353"
+  },
+  {
+    "name": "Challenge #1000: Finished Level",
+    "module": "Level Completion",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25346"
+  },
+  {
+    "name": "Challenge #13: Designing a Parallel Circuit",
+    "module": "(not in a module)",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25351"
+  },
+  {
+    "name": "Challenge #04",
+    "module": "(not in a module)",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25339"
+  },
+  {
+    "name": "Challenge 5",
+    "module": "(not in a module)",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25354"
+  },
+  {
+    "name": "Quiz 4",
+    "module": "(not in a module)",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25355"
+  },
+  {
+    "name": "Challenge #10: Resistors - Measuring Resistor Value by using Multimeter Copy",
+    "module": "(not in a module)",
+    "url": "https://lms.zebrarobotics.com/courses/1313/assignments/25347"
+  }
+]
